@@ -1,0 +1,4 @@
+confluent-kafka==2.5.0
+pandas==2.2.2
+numpy==2.0.1
+vitaldb==1.4.9
